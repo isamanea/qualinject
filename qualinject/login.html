@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Qualinject</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+<header class="topo">
+  <div class="logo-area">
+    <img src="logoqualinject.png" class="logo">
+    <div>
+      <h1>QUALINJECT</h1>
+      <p>Indústria de Borrachas e Silicones</p>
+    </div>
+  </div>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="login.html" class="ativo">Login</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="login">
+  <h2>Acesso Administrativo</h2>
+
+  <form id="formLogin" class="formulario">
+    <input type="text" id="user" placeholder="Usuário" required>
+    <input type="password" id="senha" placeholder="Senha" required>
+    <button type="submit">Entrar</button>
+  </form>
+</section>
+<footer>
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+          <div class="vw-plugin-wrapper"></div>
+        </div>
+      </div>
+      <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+      <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+      </script>
+     
+  <p>© 2025 Qualinject - Indústria de Borrachas e Silicones</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<section id="produtos" class="produtos">
+  <h2>Nossos Produtos</h2>
+  <p>Clique em um produto para ver detalhes:</p>
+  <div class="cards">
+
+    <div class="card">
+          <img src="peça5.jpg" alt="Coletor Menstrual">
+          <h3>Coletor Menstrual</h3>
+          <p>Silicone médico — confortável, seguro e esterilizável.</p>
+          <button onclick="detalhesProduto('Coletor Menstrual')">Detalhes</button>
+      </div>
+
+      <div class="card">
+          <img src="peça6.webp" alt="Pop-It">
+          <h3>Pop-It</h3>
+          <p>Brinquedo sensorial em silicone atóxico e resistente.</p>
+          <button onclick="detalhesProduto('Pop-It')">Detalhes</button>
+      </div>
+
+      <div class="card">
+          <img src="peça7.jpg" alt="Isca de Pesca">
+          <h3>Isca de Pesca</h3>
+          <p>Borracha flexível com alta resistência e durabilidade.</p>
+          <button onclick="detalhesProduto('Isca de Pesca')">Detalhes</button>
+      </div>
+
+      <div class="card">
+          <img src="peça9.jpg" alt="Peças Técnicas">
+          <h3>Peças Técnicas / Vedantes</h3>
+          <p>Vedantes, juntas e anéis industriais produzidos com precisão.</p>
+          <button onclick="detalhesProduto('Peças Técnicas / Vedantes')">Detalhes</button>
+      </div>
+
+      <div class="card">
+          <img src="peça4.jpg" alt="Peças Hospitalares">
+          <h3>Peças Hospitalares</h3>
+          <p>Componentes em silicone hospitalar seguros e autoclaváveis.</p>
+          <button onclick="detalhesProduto('Peças Hospitalares')">Detalhes</button>
+      </div>
+      <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+          <div class="vw-plugin-wrapper"></div>
+        </div>
+      </div>
+      <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+      <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+      </script>
+     
+  </div>
+</section>
+</body>
+</html>
